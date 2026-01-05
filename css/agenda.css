@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css?family=B612:400i,700,700i|Montserrat:400,400i,500,500i,600,600i,700,700i,800,800i&display=swap');
+
+ul.right li a.nav-text {
+    font-family: 'Montserrat',sans-serif;
+    font-weight: bold;
+    color: #A038C9;
+    padding: 0 10px;
+}
+ul.sidenav li a.nav-text{
+    font-family: 'Montserrat',sans-serif;
+    font-weight: 800;
+    color: #A038C9;
+}
+.sidenav-trigger {
+    color: #A038C9;
+}
+footer.page-footer {
+    margin: 0 auto;
+    background: #D63187;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+  }
+  .texto2{
+    color: #fff;
+    font-family: 'Montserrat',sans-serif;
+    font-weight: 800;
+  }
+  .without-shadow{
+    font-family: 'B612',sans-serif;
+    font-style: italic;
+    color: #fff;
+    font-weight: 800;
+    text-shadow: 0 0 0.3em #000, 0 0 0.2em #000;
+  }
+  h6{
+    margin: 0 auto;
+    background: #D63187;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    font-family: 'B612',sans-serif;
+    font-style: italic;
+    color: #f329b7;
+    font-weight: 800;
+    text-shadow: 0 0 0.3em #000, 0 0 0.2em #000;
+  }
+  .hora{
+    font-family: 'B612',sans-serif;
+    font-style: italic;
+    color: #f329b7;
+    font-weight: 800;
+    text-shadow: 0 0 0.3em #000, 0 0 0.2em #000;
+  }
+  .calendario{
+    width: 400px;  
+    height: 70vh;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+  }
+  .calendario h2{
+    font-family: 'B612',sans-serif;
+    font-style: italic;
+    font-weight: 800;
+    text-shadow: 0 0 0.3em #fffdfd, 0 0 0.2em #000;
+    color: #A038C9;
+   
+  }
+  label{
+    padding: 1.5rem;
+  }
+ 
+ 
